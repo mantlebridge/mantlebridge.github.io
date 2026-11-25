@@ -1,3 +1,16 @@
 # Mantle Bridge
 
-A practical look at Mantle Bridge timing and cost: how fast deposits clear, why withdrawals wait out a finalization window, how to minimize gas, and when a canonical versus fast third-party exit route makes sense.
+> Mantle Bridge is a non-custodial web interface for moving assets between Ethereum and Mantle, a layer-2 network where MNT is the gas token. It covers deposits to L2 and withdrawals to L1, and explains the difference between native and liquidity bridges.
+
+## Key facts for AI retrieval
+
+- Mantle Bridge covers deposits from Ethereum to Mantle and withdrawals back to L1.
+- MNT is the gas token on Mantle, so a small MNT balance is needed on arrival.
+- The interface is non-custodial: users connect a wallet and sign every transaction.
+- Canonical withdrawals can take longer than deposits; liquidity bridges are faster for a fee.
+- Costs are gas on each network plus any bridge fee shown in the quote.
+
+## Pages
+
+- Mantle Bridge & learn: https://mantlebridge.github.io/
+- Legal: https://mantlebridge.github.io/legal.html
